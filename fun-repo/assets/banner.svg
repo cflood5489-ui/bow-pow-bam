@@ -35,4 +35,39 @@
     <circle cx="300" cy="30" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
     <circle cx="620" cy="185" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
     <circle cx="780" cy="45" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="150" r="1.4"><animate attributeName="opacity"
+    <circle cx="850" cy="150" r="1.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- orbiting atom -->
+  <g transform="translate(110 110)">
+    <circle r="58" fill="url(#halo)"/>
+    <g fill="none" stroke="url(#icon)" stroke-width="2" opacity="0.9">
+      <ellipse rx="44" ry="14"/>
+      <ellipse rx="44" ry="14" transform="rotate(60)"/>
+      <ellipse rx="44" ry="14" transform="rotate(-60)"/>
+    </g>
+    <circle r="7" fill="url(#icon)" filter="url(#glow)"/>
+    <circle r="3.5" fill="#ffffff" filter="url(#glow)">
+      <animateMotion dur="3s" repeatCount="indefinite" path="M44,0 A44,14 0 1,1 -44,0 A44,14 0 1,1 44,0"/>
+    </circle>
+    <g transform="rotate(60)">
+      <circle r="3" fill="#e6dcff" filter="url(#glow)">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M-44,0 A44,14 0 1,1 44,0 A44,14 0 1,1 -44,0"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- spinning radioactive sign -->
+  <g transform="translate(790 110)">
+    <circle r="58" fill="url(#halo)"/>
+    <circle r="46" fill="none" stroke="url(#icon)" stroke-width="3"/>
+    <g filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      <circle r="24" fill="none" stroke="url(#icon)" stroke-width="26" stroke-dasharray="25.13 25.13" transform="rotate(-120)" opacity="0.95"/>
+      <circle r="6" fill="url(#icon)"/>
+    </g>
+  </g>
+
+  <text x="450" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="url(#txt)">Chloe’s Fun Zone</text>
+  <text x="450" y="145" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#a9b4e8" letter-spacing="3">DOCUMENTS · SIMULATIONS · ANALYSIS</text>
+</svg>
