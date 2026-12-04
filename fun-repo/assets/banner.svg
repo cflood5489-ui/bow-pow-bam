@@ -35,16 +35,4 @@
     <circle cx="300" cy="30" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
     <circle cx="620" cy="185" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
     <circle cx="780" cy="45" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="150" r="1.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>
-  </g>
-
-  <!-- orbiting atom -->
-  <g transform="translate(110 110)">
-    <circle r="58" fill="url(#halo)"/>
-    <g fill="none" stroke="url(#icon)" stroke-width="2" opacity="0.9">
-      <ellipse rx="44" ry="14"/>
-      <ellipse rx="44" ry="14" transform="rotate(60)"/>
-      <ellipse rx="44" ry="14" transform="rotate(-60)"/>
-    </g>
-    <circle r="7" fill="url(#icon)" filter="url(#glow)"/>
-    <circle r="3.5"
+    <circle cx="850" cy="150" r="1.4"><animate attributeName="opacity"
