@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="banner.svg" alt="Chloe's Fun Zone banner" width="100%"/>
+</p>
+
+<p align="center">
   <a href="../research-documents/">📄 Research Document</a> &nbsp;•&nbsp;
   <a href="../simulation-related/">🌀 Simulation Related</a> &nbsp;•&nbsp;
   <a href="../analysis-related/">📊 Analysis Related</a> &nbsp;•&nbsp;
