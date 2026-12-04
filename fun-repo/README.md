@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="The Research Lab banner" width="100%"/>
+  <img src="assets/banner.svg" alt="Chloe's Fun Zone banner" width="100%"/>
 </p>
 
 <p align="center">
@@ -9,12 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/YOUR-USERNAME/YOUR-REPO?style=flat-square&color=ef476f" alt="last commit"/>
-  <img src="https://img.shields.io/github/repo-size/YOUR-USERNAME/YOUR-REPO?style=flat-square&color=7bdff2" alt="repo size"/>
   <img src="https://img.shields.io/badge/curiosity-100%25-ffd166?style=flat-square" alt="curiosity 100%"/>
 </p>
 
-<p align="center"><b>wowza!</b></p>
+<p align="center"><b>woooowza</b></p>
 
 ---
 
@@ -56,12 +54,6 @@
 | [`analysis-related/figures`](analysis-related/figures) | Plots & charts |
 
 </details>
-
----
-
-<p align="center">
-  🌐 <b>Prefer real clickable tabs?</b> This repo includes a mini website in <a href="docs/"><code>docs/</code></a> — turn on GitHub Pages to see it.
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1240,50:2b1b5e,100:0f3b57&height=100&section=footer" width="100%" alt="footer wave"/>
