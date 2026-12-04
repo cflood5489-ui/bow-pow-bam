@@ -1,1 +1,50 @@
-<p align="center"> <img src="assets/banner.svg" alt="Chloe’s Fun Zone banner" width="100%"/> </p> <p align="center"> <a href="research-documents/"><img src="https://img.shields.io/badge/📄_Research_Document-ffd166?style=for-the-badge&labelColor=1a1240" alt="Research Document tab"/></a> <a href="simulation-related/"><img src="https://img.shields.io/badge/🌀_Simulation_Related-7bdff2?style=for-the-badge&labelColor=1a1240" alt="Simulation Related tab"/></a> <a href="analysis-related/"><img src="https://img.shields.io/badge/📊_Analysis_Related-06d6a0?style=for-the-badge&labelColor=1a1240" alt="Analysis Related tab"/></a> </p> <p align="center"> <img src="https://img.shields.io/github/last-commit/YOUR-USERNAME/YOUR-REPO?style=flat-square&color=ef476f" alt="last commit"/> <img src="https://img.shields.io/github/repo-size/YOUR-USERNAME/YOUR-REPO?style=flat-square&color=7bdff2" alt="repo size"/> <img src="https://img.shields.io/badge/curiosity-100%25-ffd166?style=flat-square" alt="curiosity 100%"/> </p> <p align="center"><b>✨ Click a tab above, or open a section below ✨</b></p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1240"/>
+      <stop offset="50%" stop-color="#2b1b5e"/>
+      <stop offset="100%" stop-color="#0f3b57"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9b6ff">
+        <animate attributeName="stop-color" values="#c9b6ff;#8fd3f4;#c9b6ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8fd3f4">
+        <animate attributeName="stop-color" values="#8fd3f4;#c9b6ff;#8fd3f4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9b6ff"/>
+      <stop offset="100%" stop-color="#8fd3f4"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#8fd3f4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8fd3f4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#bg)"/>
+
+  <!-- twinkling stars -->
+  <g fill="#fff">
+    <circle cx="60" cy="40" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="170" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="30" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="185" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="45" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="150" r="1.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- orbiting atom -->
+  <g transform="translate(110 110)">
+    <circle r="58" fill="url(#halo)"/>
+    <g fill="none" stroke="url(#icon)" stroke-width="2" opacity="0.9">
+      <ellipse rx="44" ry="14"/>
+      <ellipse rx="44" ry="14" transform="rotate(60)"/>
+      <ellipse rx="44" ry="14" transform="rotate(-60)"/>
+    </g>
+    <circle r="7" fill="url(#icon)" filter="url(#glow)"/>
+    <circle r="3.5"
