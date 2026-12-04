@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/curiosity-100%25-ffd166?style=flat-square" alt="curiosity 100%"/>
 </p>
 
-<p align="center"><b>✨ Click a tab above, or open a section below ✨</b></p>
+<p align="center"><b>wowza!</b></p>
 
 ---
 
